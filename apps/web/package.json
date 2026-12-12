@@ -20,7 +20,7 @@
   "devDependencies": {
     "@axe-core/playwright": "^4.14.0",
     "@cleaning-planner/schedule": "^0.0.0",
-    "@lhci/cli": "^0.16.1",
+    "@lhci/cli": "^0.17.0",
     "@playwright/test": "^1.65.1",
     "@serwist/build": "^9.5.15",
     "@tailwindcss/postcss": "^4.3.5",
